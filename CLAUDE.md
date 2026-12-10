@@ -4,7 +4,7 @@ Plain HTML/CSS static site, deployed on Netlify (forms via Netlify Forms). Rebui
 
 ## Goals
 - Present Honoring Our Heroes as the organization (mission on the home page); events are listed under it, each with its own page (`/events/luncheon/`, `/events/vietnam-veterans/`).
-- Until next year's luncheon details exist, the luncheon page shows 2026 info labelled as 2026.
+- Next luncheon: Sunday, November 7, 2027; doors noon, program 1:00 PM. Venue not confirmed: don't name one until Camryn says so. Tickets, drawing and keynote still show 2026 info labelled as 2026.
 - Promote the annual luncheon. Make it obvious how a veteran attends (tickets are free, picked up in person — no online sign-up) and how a sponsor gives.
 - Home page must explain the organization within ~10 seconds; event details stay off the home page.
 - Tickets: free for veterans + 1 guest; $10 for anyone else (sold at the same pickup locations). Picked up in person starting Sept 14; none at the door.
