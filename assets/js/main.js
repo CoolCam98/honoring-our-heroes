@@ -50,7 +50,7 @@
       track('map_click', { link_text: label });
     } else if (/square\.site|squareup\.com/.test(href)) {
       track('shop_click', { link_text: label });
-    } else if (href === '/events/#tickets' || href === '#attend' || href === '#tickets') {
+    } else if (href === '/events/luncheon/#tickets' || href === '#tickets') {
       track('tickets_info_click', { link_text: label });
     }
   });

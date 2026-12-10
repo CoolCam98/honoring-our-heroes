@@ -3,8 +3,10 @@
 Plain HTML/CSS static site, deployed on Netlify (forms via Netlify Forms). Rebuild of an older single-page site; keep its navy/cream/gold/red theme.
 
 ## Goals
-- Advertise the annual luncheon. Make it obvious how a veteran attends (tickets are free, picked up in person — no online sign-up) and how a sponsor gives.
-- Home page must explain the organization and event within ~10 seconds.
+- Present Honoring Our Heroes as the organization (mission on the home page); events are listed under it, each with its own page (`/events/luncheon/`, `/events/vietnam-veterans/`).
+- Until next year's luncheon details exist, the luncheon page shows 2026 info labelled as 2026.
+- Promote the annual luncheon. Make it obvious how a veteran attends (tickets are free, picked up in person — no online sign-up) and how a sponsor gives.
+- Home page must explain the organization within ~10 seconds; event details stay off the home page.
 - Tickets: free for veterans + 1 guest; $10 for anyone else (sold at the same pickup locations). Picked up in person starting Sept 14; none at the door.
 - $10 is the non-veteran ticket price, not a sponsorship. Don't use "sponsor a seat for $10". Sponsor tiers start at $100 (Friend = any amount).
 - Welcome Home Vietnam Veterans: listed on Events, date TBD.
@@ -22,7 +24,7 @@ Plain HTML/CSS static site, deployed on Netlify (forms via Netlify Forms). Rebui
 
 ## Structure
 - Header and footer are copied into every page — keep them identical (only `aria-current="page"` moves).
-- Pages: `/`, `/about/` (+ `/about/friends/`, `/about/partners/`), `/events/`, `/gallery/`, `/contact/`, `/support/` (+ `/support/sponsor/`, `/support/donate/`, `/support/volunteer/`).
+- Pages: `/`, `/about/` (+ `/about/friends/`, `/about/partners/`), `/events/` (+ `/events/luncheon/`, `/events/vietnam-veterans/`), `/gallery/`, `/contact/`, `/support/` (+ `/support/sponsor/`, `/support/donate/`, `/support/volunteer/`).
 - Footer: HOH logo, "Presented by Judy & Ed Wise", Veterans Crisis Line, © + "Website by Premium Media". No nav links in footer.
 - Missing links/images are marked `TODO` in comments.
 - New pages: `python3 tools/new-page.py` copies the header/footer from index.html.

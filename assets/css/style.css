@@ -608,3 +608,21 @@ kbd { font: 600 .9em/1 var(--sans); padding: .15em .45em; border: 1px solid var(
   .ss-speed-row { max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .ss-img { transition: none; } }
+
+/* ---------- organization home: mission, events, photos ---------- */
+.mission { background: linear-gradient(180deg, var(--navy-2), var(--navy)); border-block: 4px solid var(--red); }
+.mission .stars { color: var(--light); letter-spacing: .3em; margin-bottom: .5rem; }
+.ribbon { display: inline-block; background: var(--red); color: #fff; padding: .35em 1.6em; font-size: clamp(1.7rem, 4vw, 2.6rem); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 1.2em; clip-path: polygon(0 0, 100% 0, calc(100% - .6em) 50%, 100% 100%, 0 100%, .6em 50%); }
+.mission .mission-text { color: var(--light); font-size: 1.15rem; }
+.mission .mission-closer { color: #fff; font: 600 clamp(1.25rem, 2.6vw, 1.6rem)/1.45 var(--serif); border: 2px solid var(--red); outline: 1px solid var(--light-soft); outline-offset: 4px; background: rgba(185, 70, 59, .22); padding: 24px; margin: 2rem 0 0; }
+.event-cards { margin-bottom: 0; }
+.event-cards .card h3 { margin-bottom: .6em; }
+.bg-cream .card.card-soon { border: 2px dashed var(--gold-deep); background: transparent; }
+.photo-strip { display: grid; gap: clamp(8px, 1.2vw, 14px); grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 800px) { .photo-strip { grid-template-columns: repeat(3, 1fr); } }
+.photo-strip img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; border-radius: 4px; }
+.after-grid { margin: 28px 0 0; }
+.after-grid a { color: var(--ink); display: inline-block; padding-block: 10px; }
+.page-hero .notice { margin-top: 24px; color: var(--light); }
+.thanks h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.thanks p { margin-bottom: 0; }
